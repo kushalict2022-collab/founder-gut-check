@@ -27,6 +27,11 @@ Claude:  Asks you 11 sharp questions
 You get: A report that opens with the verdict  →  BUILD ✅  /  PIVOT 🔄  /  KILL ❌
 ```
 
+## 👀 See a real report
+
+**[Example: an animated econ-explainer app for IGCSE & IB students →](examples/econ-reels-app.md)**
+Verdict: **PIVOT 🔄**, 31/70. The graveyard turned up 4 study apps that students loved but wouldn't pay for.
+
 ## 📄 What's in the report
 
 **At the top, a one-minute read:**
